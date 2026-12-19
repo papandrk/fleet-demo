@@ -25,8 +25,7 @@
     </dependencies>
 
     <build>
-        <!-- Produces target/fleet-demo.war so our URL stays clean -->
-        <finalName>fleet-demo</finalName>
+        <finalName>fleet-demo-app</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
